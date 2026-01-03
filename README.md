@@ -146,17 +146,7 @@ open index.html
 
 </div>
 
----
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=samuel00ferreira00&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuel00ferreira00&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E63946"/>
-
-</div>
 
 ---
 
@@ -166,7 +156,7 @@ open index.html
 
 <br/>
 
-**Feito com ❤️ por Samuel Ferreira**
+**Feito por Samuel Ferreira**
 
 <img src="https://komarev.com/ghpvc/?username=samuel00ferreira00&color=E63946&style=flat-square&label=Visualizações" alt="Profile views"/>
 
